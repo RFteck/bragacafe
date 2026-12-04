@@ -1,0 +1,2018 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#241208" name="theme-color"/>
+  <title>
+   Braga Caf&eacute; &mdash; Do campo &agrave; sua x&iacute;cara
+  </title>
+  <style>
+   @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{
+--espresso:#241208;
+--dark:#160b05;
+--brown:#4b2815;
+--gold:#d99b43;
+--cream:#f8eddd;
+--paper:#f2e3ce;
+--ink:#26170f;
+--muted:#826d5a;
+--line:#dfc8aa;
+--white:#fffaf2;
+--shadow:0 18px 45px #24120818}
+*{
+box-sizing:border-box}
+html{
+scroll-behavior:smooth}
+body{
+margin:0;
+background:var(--cream);
+color:var(--ink);
+font-family:'DM Sans',sans-serif}
+button,input,select,textarea{
+font:inherit}
+button{
+cursor:pointer}
+.serif{
+font-family:'Playfair Display',serif}
+.announcement{
+background:#160b05;
+color:#f5dfc0;
+text-align:center;
+padding:9px 16px;
+font-size:11px;
+letter-spacing:.08em}
+.announcement b{
+color:#efb65f}
+.header{
+position:sticky;
+top:0;
+z-index:20;
+background:#241208f5;
+color:#fff4e5;
+border-bottom:1px solid #ffffff19;
+backdrop-filter:blur(14px)}
+.nav{
+max-width:1200px;
+margin:auto;
+min-height:76px;
+padding:12px 24px;
+display:flex;
+align-items:center;
+gap:28px}
+.brand{
+display:flex;
+align-items:center;
+gap:11px;
+text-decoration:none;
+color:inherit;
+min-width:240px}
+.brand-mark{
+width:43px;
+height:43px;
+border:1.5px solid var(--gold);
+border-radius:50%;
+display:grid;
+place-items:center;
+color:var(--gold);
+font-size:25px}
+.brand-name{
+font:500 26px 'Playfair Display',serif;
+line-height:1}
+.brand-tag{
+font:italic 12px 'Playfair Display',serif;
+color:#dca34f;
+margin-top:5px}
+.navlinks{
+display:flex;
+align-items:center;
+gap:25px;
+margin:auto}
+.navlinks a,.nav-action{
+color:#f7ead9;
+text-decoration:none;
+font-size:13px;
+opacity:.9}
+.navlinks a:hover,.nav-action:hover{
+color:#efb65f}
+.nav-tools{
+display:flex;
+align-items:center;
+gap:15px}
+.search{
+display:flex;
+border:1px solid #76502d;
+border-radius:30px;
+overflow:hidden}
+.search input{
+width:130px;
+background:transparent;
+color:white;
+border:0;
+padding:10px 13px;
+outline:0;
+font-size:12px}
+.search button{
+border:0;
+background:transparent;
+color:#e9b66a;
+padding:0 12px}
+.icon-btn{
+background:transparent;
+color:#f8ead8;
+border:0;
+font-size:19px;
+position:relative}
+.count{
+position:absolute;
+top:-7px;
+right:-9px;
+background:var(--gold);
+color:#201006;
+border-radius:50%;
+font-size:10px;
+width:17px;
+height:17px;
+display:grid;
+place-items:center;
+font-weight:700}
+.menu-toggle{
+display:none;
+background:none;
+border:0;
+color:white;
+font-size:24px}
+.hero{
+min-height:500px;
+background:linear-gradient(90deg,#170b04f2 0%,#241208b8 42%,#24120820 100%),url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=88') center/cover;
+display:flex;
+align-items:center;
+color:#fff4e5}
+.hero-inner{
+width:min(1120px,100%);
+margin:auto;
+padding:70px 28px}
+.eyebrow{
+font-size:10px;
+letter-spacing:.35em;
+text-transform:uppercase;
+color:#e4ad5d;
+font-weight:700}
+.hero h1{
+font:500 clamp(48px,7vw,88px)/.99 'Playfair Display',serif;
+max-width:600px;
+margin:20px 0}
+.hero h1 em{
+color:#e8b568;
+font-weight:500}
+.hero p{
+max-width:430px;
+color:#f0ddc8;
+font:18px/1.6 'Playfair Display',serif}
+.actions{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin-top:28px}
+.btn{
+border:1px solid transparent;
+border-radius:30px;
+padding:13px 21px;
+font-weight:700;
+font-size:12px;
+transition:.2s}
+.btn-primary{
+background:var(--gold);
+color:#211006}
+.btn-primary:hover{
+background:#f0bd6d;
+transform:translateY(-2px)}
+.btn-outline{
+background:transparent;
+color:#fff2e0;
+border-color:#e9cda9}
+.btn-outline:hover{
+background:#ffffff16}
+.btn-dark{
+background:var(--espresso);
+color:#fff1df}
+.btn-light{
+background:#f5e7d4;
+color:#31190c;
+border:1px solid var(--line)}
+.benefits{
+background:#1d0e06;
+color:#f8ead8}
+.benefit-wrap{
+max-width:1150px;
+margin:auto;
+padding:20px 24px;
+display:grid;
+grid-template-columns:repeat(4,1fr)}
+.benefit{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:13px;
+border-right:1px solid #684324;
+padding:6px 10px}
+.benefit:last-child{
+border:0}
+.benefit .symbol{
+font-size:25px;
+color:var(--gold)}
+.benefit strong{
+display:block;
+font:500 15px 'Playfair Display',serif}
+.benefit small{
+color:#c9ad8c;
+font-size:10px}
+.section{
+max-width:1200px;
+margin:auto;
+padding:78px 24px}
+.section-head{
+text-align:center;
+margin-bottom:32px}
+.section-head .eyebrow{
+color:#9a6229}
+.section-head h2{
+font:500 clamp(34px,4vw,49px) 'Playfair Display',serif;
+margin:9px 0}
+.section-head p{
+color:var(--muted);
+font-size:13px}
+.products{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px}
+.product{
+background:#fff8ee;
+border:1px solid #ead7bf;
+border-radius:17px;
+overflow:hidden;
+box-shadow:0 8px 24px #4b28150b;
+transition:.25s}
+.product:hover{
+transform:translateY(-5px);
+box-shadow:var(--shadow)}
+.product-img{
+height:225px;
+background:#d9b58b center/cover;
+position:relative}
+.tag{
+position:absolute;
+top:13px;
+left:13px;
+background:#251309e8;
+color:#f5d7a6;
+padding:7px 10px;
+border-radius:20px;
+font-size:9px;
+letter-spacing:.1em;
+text-transform:uppercase}
+.product-body{
+padding:17px}
+.product-body h3{
+font:600 20px 'Playfair Display',serif;
+margin:0 0 5px}
+.product-body p{
+font-size:11px;
+color:var(--muted);
+min-height:30px;
+margin:0 0 14px}
+.product-bottom{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:8px}
+.price{
+font-weight:700;
+font-size:15px}
+.add{
+border:0;
+background:#32190b;
+color:#fff0dd;
+border-radius:22px;
+padding:9px 12px;
+font-size:10px;
+font-weight:700}
+.add:hover{
+background:#78431f}
+.story{
+display:grid;
+grid-template-columns:1fr 1fr;
+min-height:360px;
+background:#211006;
+color:#fff1df;
+border-radius:22px;
+overflow:hidden;
+box-shadow:var(--shadow)}
+.story-image{
+background:url('https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=85') center/cover;
+min-height:330px}
+.story-copy{
+padding:55px;
+align-self:center}
+.story-copy h2{
+font:500 38px/1.1 'Playfair Display',serif;
+margin:14px 0}
+.story-copy p{
+color:#d8c2a7;
+font-size:13px;
+line-height:1.8}
+.shipping{
+margin-top:28px;
+display:grid;
+grid-template-columns:1fr 1fr;
+border-radius:18px;
+overflow:hidden;
+background:#2b160a;
+color:#fff0dc}
+.shipping-copy{
+padding:35px}
+.shipping h3{
+font:500 31px 'Playfair Display',serif;
+margin:0 0 8px}
+.shipping p{
+font-size:12px;
+color:#d8c0a2;
+line-height:1.6}
+.cep-row{
+display:flex;
+gap:8px;
+margin-top:18px}
+.cep-row input{
+min-width:0;
+flex:1;
+padding:13px 15px;
+border-radius:10px;
+border:0;
+background:#fff2df;
+color:#26170f;
+outline:none}
+.shipping-art{
+background:linear-gradient(90deg,#2b160a55,#2b160a00),url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1000&q=85') center/cover;
+min-height:240px}
+.result{
+font-size:12px;
+color:#f1bd70;
+margin-top:12px;
+min-height:18px}
+.footer{
+background:#180c05;
+color:#f4e4d0;
+padding:45px 24px 20px}
+.footer-inner{
+max-width:1150px;
+margin:auto;
+display:grid;
+grid-template-columns:1.5fr 1fr 1fr 1.3fr;
+gap:30px}
+.footer h4{
+font:500 18px 'Playfair Display',serif;
+margin:0 0 14px}
+.footer p,.footer a{
+color:#cbb69c;
+font-size:11px;
+line-height:1.9;
+text-decoration:none;
+display:block}
+.footer a:hover{
+color:#edb45e}
+.copyright{
+max-width:1150px;
+margin:30px auto 0;
+padding-top:16px;
+border-top:1px solid #4b2d19;
+color:#a99074;
+font-size:10px;
+display:flex;
+justify-content:space-between}
+.modal-backdrop{
+display:none;
+position:fixed;
+inset:0;
+background:#130901b9;
+z-index:50;
+align-items:center;
+justify-content:center;
+padding:18px}
+.modal-backdrop.open{
+display:flex}
+.modal{
+background:#fff7eb;
+color:#26170f;
+border-radius:18px;
+max-width:520px;
+width:100%;
+max-height:90vh;
+overflow:auto;
+padding:25px;
+box-shadow:0 30px 80px #0007}
+.modal h2{
+font:500 30px 'Playfair Display',serif;
+margin:0 0 16px}
+.modal-close{
+float:right;
+border:0;
+background:transparent;
+font-size:24px;
+color:#6b4a32}
+.field{
+display:grid;
+gap:6px;
+margin:12px 0}
+.field label{
+font-size:11px;
+font-weight:700;
+color:#6c513b}
+.field input,.field textarea,.field select{
+width:100%;
+border:1px solid #dfc8aa;
+background:#fffdf8;
+border-radius:9px;
+padding:12px;
+color:#241208;
+outline-color:#c88b3b}
+.cart-line{
+display:flex;
+justify-content:space-between;
+gap:12px;
+padding:12px 0;
+border-bottom:1px solid #ead9c4;
+font-size:13px}
+.cart-line small{
+display:block;
+color:#8d765e}
+.qty{
+display:flex;
+align-items:center;
+gap:8px}
+.qty button{
+border:1px solid #d9c2a5;
+background:#fff5e7;
+border-radius:50%;
+width:24px;
+height:24px}
+.total{
+display:flex;
+justify-content:space-between;
+font-weight:700;
+font-size:17px;
+padding:18px 0}
+.muted{
+color:#8a755e;
+font-size:11px;
+line-height:1.6}
+.admin-screen{
+display:none;
+min-height:100vh;
+background:#f2e7d8}
+.admin-screen.active{
+display:block}
+.admin-top{
+background:#211006;
+color:white;
+padding:18px 24px;
+display:flex;
+justify-content:space-between;
+align-items:center}
+.admin-layout{
+max-width:1150px;
+margin:auto;
+padding:30px 20px}
+.admin-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:13px;
+margin:20px 0}
+.stat{
+background:#fff9f0;
+border:1px solid #e5d1b6;
+border-radius:13px;
+padding:18px}
+.stat small{
+color:#8a7359}
+.stat strong{
+display:block;
+font:500 27px 'Playfair Display',serif;
+margin-top:7px}
+.admin-panel{
+background:#fff9f0;
+border:1px solid #e5d1b6;
+border-radius:14px;
+padding:20px;
+margin:16px 0;
+overflow:auto}
+.admin-panel h3{
+font:500 23px 'Playfair Display',serif;
+margin:0 0 15px}
+.admin-table{
+width:100%;
+border-collapse:collapse;
+font-size:12px;
+min-width:540px}
+.admin-table th,.admin-table td{
+text-align:left;
+padding:12px;
+border-bottom:1px solid #eadbc8}
+.admin-table th{
+color:#866b4d}
+.small-btn{
+border:0;
+background:#ead7bd;
+color:#321b0c;
+border-radius:7px;
+padding:7px 10px;
+font-size:10px;
+font-weight:700;
+margin:2px}
+.small-btn.danger{
+background:#f2d7cb;
+color:#8a2818}
+.admin-actions{
+display:flex;
+gap:10px;
+flex-wrap:wrap}
+.hidden{
+display:none!important}
+:root{
+scroll-padding-top:90px}
+@keyframes riseIn{
+from{
+opacity:0;
+transform:translateY(26px)}
+to{
+opacity:1;
+transform:translateY(0)}
+}
+@keyframes softZoom{
+from{
+transform:scale(1.08)}
+to{
+transform:scale(1)}
+}
+@keyframes shimmer{
+0%{
+background-position:150% 0}
+100%{
+background-position:-150% 0}
+}
+@keyframes floatBean{
+0%,100%{
+transform:translateY(0) rotate(-5deg)}
+50%{
+transform:translateY(-8px) rotate(5deg)}
+}
+.hero{
+position:relative;
+overflow:hidden}
+.hero:after{
+content:'✦';
+position:absolute;
+right:8%;
+top:18%;
+font-size:34px;
+color:#e4ad5d66;
+animation:floatBean 5s ease-in-out infinite;
+pointer-events:none}
+.hero-inner{
+animation:riseIn .9s both}
+.hero h1{
+letter-spacing:-.035em}
+.hero p{
+animation:riseIn .9s .15s both}
+.hero .actions{
+animation:riseIn .9s .3s both}
+.product{
+opacity:0;
+transform:translateY(18px);
+transition:transform .35s,box-shadow .35s,opacity .6s}
+.product.revealed{
+opacity:1;
+transform:translateY(0)}
+.product-img{
+transition:background-size .5s;
+background-size:100% auto}
+.product:hover .product-img{
+background-size:108% auto}
+.section-head{
+animation:riseIn .7s both}
+.benefit{
+transition:transform .25s}
+.benefit:hover{
+transform:translateY(-4px)}
+.story-image,.shipping-art{
+transition:background-position .6s}
+.story:hover .story-image{
+background-position:55% center}
+.btn,.add,.icon-btn{
+transition:transform .2s,background .2s,box-shadow .2s}
+.btn:active,.add:active{
+transform:scale(.97)}
+.add{
+box-shadow:0 4px 12px #24120820}
+.add:hover{
+box-shadow:0 7px 17px #24120830}
+.modal{
+animation:riseIn .25s both}
+.modal-backdrop{
+backdrop-filter:blur(5px)}
+.cart-line{
+align-items:center}
+.cart-line .qty button:hover{
+background:#e5c79e}
+.cart-summary{
+background:#f6ead9;
+border:1px solid #e8d3b7;
+border-radius:12px;
+padding:14px;
+margin:12px 0}
+.checkout-note{
+background:#f5eadb;
+border-left:3px solid #c88b3b;
+padding:10px 12px;
+border-radius:5px;
+font-size:11px;
+color:#72583e;
+line-height:1.5}
+.loading-btn{
+opacity:.65;
+pointer-events:none}
+.admin-screen{
+animation:riseIn .3s both}
+.admin-panel{
+box-shadow:0 8px 24px #4b28150a}
+.admin-table tr:hover td{
+background:#fbf0e1}
+.toast-enter{
+animation:riseIn .25s both}
+@media(max-width:900px){
+.nav{
+gap:12px}
+.brand{
+min-width:auto}
+.navlinks{
+gap:13px}
+.navlinks a{
+font-size:11px}
+.search{
+display:none}
+.products{
+grid-template-columns:repeat(2,1fr)}
+.footer-inner{
+grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+.announcement{
+font-size:9px}
+.nav{
+min-height:65px;
+padding:10px 16px;
+justify-content:space-between}
+.brand-name{
+font-size:21px}
+.brand-mark{
+width:37px;
+height:37px}
+.menu-toggle{
+display:block}
+.navlinks{
+display:none;
+position:absolute;
+top:65px;
+left:0;
+right:0;
+background:#241208;
+padding:18px 22px;
+flex-direction:column;
+align-items:flex-start}
+.navlinks.show{
+display:flex}
+.nav-tools{
+gap:10px}
+.nav-action{
+display:none}
+.hero{
+min-height:510px;
+background-position:60% center}
+.hero-inner{
+padding:60px 22px}
+.hero p{
+font-size:16px}
+.benefit-wrap{
+grid-template-columns:repeat(2,1fr);
+gap:12px}
+.benefit{
+justify-content:flex-start;
+border:0;
+padding:7px}
+.benefit strong{
+font-size:13px}
+.section{
+padding:55px 16px}
+.products{
+gap:10px}
+.product-img{
+height:155px}
+.product-body{
+padding:12px}
+.product-body h3{
+font-size:17px}
+.product-body p{
+font-size:10px}
+.product-bottom{
+align-items:flex-start;
+flex-direction:column}
+.add{
+width:100%}
+.story{
+grid-template-columns:1fr}
+.story-image{
+min-height:220px}
+.story-copy{
+padding:30px 24px}
+.story-copy h2{
+font-size:31px}
+.shipping{
+grid-template-columns:1fr}
+.shipping-art{
+min-height:150px;
+grid-row:1}
+.shipping-copy{
+padding:25px 20px}
+.footer-inner{
+grid-template-columns:1fr 1fr;
+gap:24px}
+.copyright{
+gap:10px;
+flex-direction:column}
+.admin-grid{
+grid-template-columns:repeat(2,1fr)}
+}
+.brand-mark{
+flex:0 0 43px;
+overflow:hidden;
+background:linear-gradient(145deg,#38200f,#1b0d05);
+box-shadow:inset 0 0 0 3px #d99b4318,0 4px 14px #0003}
+.brand-mark svg{
+width:29px;
+height:29px;
+display:block}
+.icon-btn{
+font-size:21px;
+padding:7px 9px;
+border:1px solid #76502d;
+border-radius:14px}
+.icon-btn:hover{
+background:#ffffff12;
+transform:translateY(-2px)}
+.admin-top{
+position:sticky;
+top:0;
+z-index:30;
+box-shadow:0 8px 25px #160b0522}
+.admin-layout{
+animation:riseIn .45s both}
+.admin-grid .stat{
+position:relative;
+overflow:hidden;
+transition:transform .25s,box-shadow .25s}
+.admin-grid .stat:hover{
+transform:translateY(-4px);
+box-shadow:0 14px 30px #4b28151a}
+.admin-grid .stat:after{
+content:"";
+position:absolute;
+width:75px;
+height:75px;
+border-radius:50%;
+right:-25px;
+top:-28px;
+background:#d99b4318}
+.admin-panel{
+transition:transform .25s,box-shadow .25s}
+.admin-panel:hover{
+box-shadow:0 14px 32px #4b281514}
+.chart-grid{
+display:grid;
+grid-template-columns:1.5fr 1fr;
+gap:16px;
+margin:18px 0}
+.chart-card{
+background:#fff9f0;
+border:1px solid #e5d1b6;
+border-radius:15px;
+padding:19px;
+min-width:0}
+.chart-card h3{
+font:500 21px 'Playfair Display',serif;
+margin:0 0 5px}
+.chart-card p{
+font-size:11px;
+color:#8a7359;
+margin:0 0 14px}
+.chart-card canvas{
+width:100%;
+height:220px;
+display:block}
+.admin-guide{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px}
+.guide-step{
+background:#fff3e2;
+border:1px solid #ead5b9;
+border-radius:12px;
+padding:15px}
+.guide-step b{
+display:block;
+font:500 17px 'Playfair Display',serif;
+margin-bottom:6px}
+.guide-step p{
+font-size:11px;
+line-height:1.6;
+color:#765d43;
+margin:0}
+.permission-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+padding:12px;
+background:#fff3e2;
+border-radius:10px;
+font-size:12px}
+.permission-grid label{
+display:flex;
+gap:7px;
+align-items:center}
+.permission-grid input{
+accent-color:#8b541f}
+@media(max-width:600px){
+.permission-grid{
+grid-template-columns:1fr}
+}
+ .account-orders{display:grid;gap:10px;margin-top:14px}
+.account-order{background:#fff8ed;border:1px solid #e6d2b7;border-radius:12px;padding:13px}
+.account-order-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.account-order small{display:block;color:#826d5a;margin-top:5px}
+.pickup-info{background:#f4eadb;border-radius:10px;padding:12px;font-size:12px;color:#765d43;line-height:1.5}
+.account-tabs{display:flex;gap:8px;margin:14px 0}
+.account-tabs button{flex:1}
+.checkout-methods{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin:14px 0}
+.checkout-method{
+border:1px solid #dfc8aa;
+border-radius:12px;
+padding:13px;
+background:#fffdf8;
+display:flex;
+gap:9px;
+align-items:center;
+cursor:pointer}
+.checkout-method:has(input:checked){
+border-color:#b8792d;
+background:#fff0d8;
+box-shadow:0 0 0 2px #d99b4320}
+.checkout-method input{
+accent-color:#8b541f}
+.cep-status{
+font-size:11px;
+color:#8b5b25;
+min-height:16px;
+margin-top:4px}
+.payment-result{
+background:#f7ead8;
+border:1px solid #e5cfb0;
+border-radius:12px;
+padding:15px;
+margin-top:14px;
+overflow-wrap:anywhere}
+.payment-result textarea{
+width:100%;
+min-height:90px;
+border:1px solid #d9c2a5;
+border-radius:8px;
+padding:10px;
+background:#fffdf8}
+@media(max-width:700px){
+.chart-grid{
+grid-template-columns:1fr}
+.admin-guide{
+grid-template-columns:1fr}
+.chart-card canvas{
+height:190px}
+.brand-mark{
+flex-basis:37px}
+}
+.cart-icon svg{
+width:23px;
+height:23px;
+display:block;
+fill:none;
+stroke:currentColor;
+stroke-width:1.7;
+stroke-linecap:round;
+stroke-linejoin:round}
+.icon-btn{
+padding:7px;
+min-width:40px;
+min-height:40px;
+display:grid;
+place-items:center}
+img,svg,canvas{
+max-width:100%}
+body{
+overflow-x:hidden}
+.admin-screen,.admin-layout,.admin-panel,.chart-card{
+min-width:0;
+max-width:100%}
+.admin-panel{
+overflow-x:auto}
+.admin-table{
+min-width:560px}
+@media(max-width:650px){
+.announcement{
+padding:8px 10px;
+line-height:1.45;
+letter-spacing:.02em}
+.nav{
+gap:8px}
+.brand{
+gap:8px}
+.brand-name{
+font-size:19px}
+.brand-tag{
+font-size:10px}
+.nav-tools{
+gap:4px}
+.hero{
+min-height:440px;
+background-position:58% center}
+.hero-inner{
+padding:48px 20px}
+.hero h1{
+font-size:clamp(42px,12vw,58px);
+line-height:1.02}
+.hero p{
+font-size:15px;
+max-width:330px}
+.benefit-wrap{
+padding:16px 12px;
+gap:8px}
+.benefit{
+gap:8px;
+padding:8px 4px}
+.benefit .symbol{
+font-size:19px}
+.benefit strong{
+font-size:12px}
+.benefit small{
+font-size:9px}
+.section{
+padding:44px 14px}
+.section-head{
+margin-bottom:22px}
+.section-head h2{
+font-size:32px}
+.products{
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:9px}
+.product{
+min-width:0;
+border-radius:12px}
+.product-img{
+height:138px}
+.product-body{
+padding:10px}
+.product-body h3{
+font-size:16px;
+line-height:1.2}
+.product-body p{
+font-size:10px;
+line-height:1.45;
+min-height:44px}
+.product-bottom{
+gap:8px}
+.price{
+font-size:14px}
+.add{
+padding:10px 8px;
+font-size:10px}
+.story{
+border-radius:15px}
+.story-image{
+min-height:185px}
+.story-copy{
+padding:25px 19px}
+.story-copy h2{
+font-size:28px}
+.shipping{
+margin-top:18px}
+.shipping-copy{
+padding:22px 17px}
+.shipping h3{
+font-size:27px}
+.cep-row{
+flex-wrap:wrap}
+.cep-row input{
+width:100%;
+flex-basis:100%}
+.cep-row .btn{
+width:100%}
+.footer{
+padding:34px 17px 18px}
+.footer-inner{
+grid-template-columns:1fr 1fr;
+gap:22px 14px}
+.footer-inner>div{
+min-width:0}
+.footer .brand-name{
+font-size:19px}
+.copyright{
+font-size:9px}
+.modal-backdrop{
+padding:8px;
+align-items:flex-end}
+.modal{
+max-height:92dvh;
+border-radius:18px 18px 10px 10px;
+padding:20px 16px;
+width:100%}
+.modal h2{
+font-size:25px}
+.admin-top{
+padding:12px 14px;
+gap:10px;
+flex-wrap:wrap}
+.admin-top .brand{
+min-width:0}
+.admin-top>div:last-child{
+display:flex;
+gap:6px}
+.admin-top .btn{
+padding:10px 12px;
+font-size:10px}
+.admin-layout{
+padding:22px 12px}
+.admin-layout h1{
+font-size:30px}
+.admin-grid{
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:8px}
+.stat{
+padding:12px}
+.stat small{
+font-size:10px}
+.stat strong{
+font-size:23px}
+.admin-panel{
+padding:14px;
+margin:12px 0;
+border-radius:12px}
+.admin-panel h3{
+font-size:20px}
+.admin-actions{
+display:grid;
+grid-template-columns:1fr}
+.admin-actions .btn{
+width:100%}
+.permission-grid{
+grid-template-columns:1fr;
+gap:9px}
+.permission-grid label{
+align-items:flex-start;
+line-height:1.4}
+.chart-grid{
+grid-template-columns:minmax(0,1fr)}
+.chart-card{
+padding:13px}
+.chart-card canvas{
+height:170px}
+}
+@media(max-width:380px){
+.products{
+grid-template-columns:1fr}
+.product-img{
+height:190px}
+.product-body p{
+min-height:0}
+.benefit-wrap{
+grid-template-columns:1fr 1fr}
+.footer-inner{
+grid-template-columns:1fr}
+}
+.order-tools{
+display:grid;
+grid-template-columns:minmax(180px,1fr) minmax(150px,220px) auto;
+gap:10px;
+margin:12px 0 16px}
+.order-tools input,.order-tools select{
+min-width:0;
+border:1px solid #dfc8aa;
+background:#fffdf8;
+border-radius:9px;
+padding:12px;
+color:#241208}
+.stock-alerts{
+margin-top:16px}
+.stock-alert{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:12px;
+padding:11px 13px;
+margin-top:8px;
+border:1px solid #e7c6a0;
+background:#fff0dc;
+border-radius:10px;
+font-size:12px}
+.stock-alert strong{
+color:#8a451c}
+.admin-extra-actions{
+margin:12px 0}
+@media(max-width:650px){
+.order-tools{
+grid-template-columns:1fr}
+.order-tools .btn{
+width:100%}
+.stock-alert{
+align-items:flex-start;
+flex-direction:column}
+}
+  </style>
+ </head>
+ <body>
+  <div id="store">
+   <div class="announcement" id="storeAnnouncement">
+    ✦
+    <b>
+     FRETE ESPECIAL
+    </b>
+    para todo o Brasil em compras acima de R$ 199 &middot; Caf&eacute; selecionado com cuidado
+   </div>
+   <header class="header">
+    <nav class="nav">
+     <a class="brand" href="#inicio">
+      <span aria-label="Logo Braga Caf&eacute;" class="brand-mark">
+       <svg aria-hidden="true" role="img" viewbox="0 0 48 48">
+        <path d="M24 5c-8 8-12 15-12 22a12 12 0 0 0 24 0C36 20 32 13 24 5Z" fill="none" stroke="currentColor" stroke-width="1.8">
+        </path>
+        <path d="M24 12c-4 6-6 10-6 15a6 6 0 0 0 12 0c0-5-2-9-6-15Z" fill="none" stroke="currentColor" stroke-width="1.5">
+        </path>
+        <path d="M9 39c5-4 10-5 15-3 5 2 10 1 15-3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8">
+        </path>
+       </svg>
+      </span>
+      <span>
+       <span class="brand-name">
+        BRAGA CAF&Eacute;
+       </span>
+       <span class="brand-tag">
+        Do campo &agrave; sua x&iacute;cara.
+       </span>
+      </span>
+     </a>
+     <button class="menu-toggle" onclick="document.querySelector('.navlinks').classList.toggle('show')">
+      ☰
+     </button>
+     <div class="navlinks">
+      <a href="#inicio">
+       In&iacute;cio
+      </a>
+      <a href="#produtos">
+       Produtos
+      </a>
+      <a href="#historia">
+       Nossa hist&oacute;ria
+      </a>
+      <a href="#frete">
+       Entrega
+      </a>
+      <a href="#contato">
+       Contato
+      </a>
+      <a href="#" onclick="openAdmin();return false">
+       Admin ♙
+      </a>
+     </div>
+     <div class="nav-tools">
+      <a class="nav-action" href="#" onclick="openAccount();return false">
+       Minha conta
+      </a>
+      <button aria-label="Abrir carrinho" class="icon-btn cart-icon" onclick="openCart()">
+       <svg aria-hidden="true" viewbox="0 0 24 24">
+        <path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.4L22 8H6">
+        </path>
+        <circle cx="10" cy="20" r="1.3">
+        </circle>
+        <circle cx="18" cy="20" r="1.3">
+        </circle>
+       </svg>
+       <span class="count" id="cartCount">
+        0
+       </span>
+      </button>
+     </div>
+    </nav>
+   </header>
+   <main>
+    <section class="hero" id="inicio">
+     <div class="hero-inner">
+      <div class="eyebrow">
+       ORIGEM &middot; CUIDADO &middot; QUALIDADE
+      </div>
+      <h1>
+       Do campo &agrave;
+       <br/>
+       <em>
+        sua x&iacute;cara.
+       </em>
+      </h1>
+      <p>
+       Caf&eacute;s especiais, selecionados com paix&atilde;o e cultivados para transformar seus momentos em experi&ecirc;ncias.
+      </p>
+      <div class="actions">
+       <a class="btn btn-primary" href="#produtos">
+        Explorar caf&eacute;s&nbsp; &rarr;
+       </a>
+       <a class="btn btn-outline" href="#historia">
+        Conhe&ccedil;a a marca
+       </a>
+      </div>
+     </div>
+    </section>
+    <section class="benefits">
+     <div class="benefit-wrap">
+      <div class="benefit">
+       <span class="symbol">
+        ♧
+       </span>
+       <span>
+        <strong>
+         Compra segura
+        </strong>
+        <small>
+         Seus dados protegidos
+        </small>
+       </span>
+      </div>
+      <div class="benefit">
+       <span class="symbol">
+        ♧
+       </span>
+       <span>
+        <strong>
+         Entrega para o Brasil
+        </strong>
+        <small>
+         Do nosso cuidado at&eacute; voc&ecirc;
+        </small>
+       </span>
+      </div>
+      <div class="benefit">
+       <span class="symbol">
+        ◇
+       </span>
+       <span>
+        <strong>
+         Frete calculado
+        </strong>
+        <small>
+         Consulte pelo seu CEP
+        </small>
+       </span>
+      </div>
+      <div class="benefit">
+       <span class="symbol">
+        ☏
+       </span>
+       <span>
+        <strong>
+         Atendimento pr&oacute;ximo
+        </strong>
+        <small>
+         Conte com nossa equipe
+        </small>
+       </span>
+      </div>
+     </div>
+    </section>
+    <section class="section" id="produtos">
+     <div class="section-head">
+      <div class="eyebrow">
+       SELE&Ccedil;&Atilde;O BRAGA CAF&Eacute;
+      </div>
+      <h2 class="serif">
+       Nossos caf&eacute;s especiais
+      </h2>
+      <p>
+       Uma sele&ccedil;&atilde;o para acompanhar seus melhores momentos.
+      </p>
+     </div>
+     <div class="products" id="productGrid">
+     </div>
+    </section>
+    <section class="section" id="historia">
+     <div class="story">
+      <div class="story-image">
+      </div>
+      <div class="story-copy">
+       <div class="eyebrow">
+        SOBRE A BRAGA CAF&Eacute;
+       </div>
+       <h2 id="storyTitle">
+        Tradi&ccedil;&atilde;o, origem
+        <br/>
+        <em>
+         e amor pelo caf&eacute;.
+        </em>
+       </h2>
+       <p id="storyText">
+        Acreditamos que um bom caf&eacute; come&ccedil;a muito antes da primeira x&iacute;cara. Est&aacute; no cuidado com a terra, na escolha dos gr&atilde;os e no respeito a cada etapa da produ&ccedil;&atilde;o. A Braga Caf&eacute; nasce para aproximar voc&ecirc; dessa experi&ecirc;ncia.
+       </p>
+       <a class="btn btn-outline" href="#contato">
+        Fale com a gente &rarr;
+       </a>
+      </div>
+     </div>
+     <div class="shipping" id="frete">
+      <div class="shipping-copy">
+       <div class="eyebrow">
+        ENTREGA PARA TODO O BRASIL
+       </div>
+       <h3>
+        Calcule seu frete
+       </h3>
+       <p>
+        Informe seu CEP para consultar a regi&atilde;o e estimar as op&ccedil;&otilde;es de entrega. O valor exibido &eacute; uma simula&ccedil;&atilde;o inicial, n&atilde;o uma cota&ccedil;&atilde;o de transportadora.
+       </p>
+       <div class="cep-row">
+        <input id="cepInput" inputmode="numeric" maxlength="9" placeholder="Digite seu CEP (00000-000)"/>
+        <button class="btn btn-primary" onclick="calculateShipping()">
+         Calcular
+        </button>
+       </div>
+       <div class="result" id="cepResult">
+       </div>
+      </div>
+      <div class="shipping-art">
+      </div>
+     </div>
+    </section>
+   </main>
+   <footer class="footer" id="contato">
+    <div class="footer-inner">
+     <div>
+      <a class="brand" href="#inicio">
+       <span aria-label="Logo Braga Caf&eacute;" class="brand-mark">
+        <svg aria-hidden="true" role="img" viewbox="0 0 48 48">
+         <path d="M24 5c-8 8-12 15-12 22a12 12 0 0 0 24 0C36 20 32 13 24 5Z" fill="none" stroke="currentColor" stroke-width="1.8">
+         </path>
+         <path d="M24 12c-4 6-6 10-6 15a6 6 0 0 0 12 0c0-5-2-9-6-15Z" fill="none" stroke="currentColor" stroke-width="1.5">
+         </path>
+         <path d="M9 39c5-4 10-5 15-3 5 2 10 1 15-3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8">
+         </path>
+        </svg>
+       </span>
+       <span>
+        <span class="brand-name">
+         BRAGA CAF&Eacute;
+        </span>
+        <span class="brand-tag">
+         Do campo &agrave; sua x&iacute;cara.
+        </span>
+       </span>
+      </a>
+      <p>
+       Um caf&eacute; especial para fazer parte da sua hist&oacute;ria.
+      </p>
+     </div>
+     <div>
+      <h4>
+       Explore
+      </h4>
+      <a href="#inicio">
+       In&iacute;cio
+      </a>
+      <a href="#produtos">
+       Produtos
+      </a>
+      <a href="#historia">
+       Nossa hist&oacute;ria
+      </a>
+      <a href="#frete">
+       Entrega
+      </a>
+     </div>
+     <div>
+      <h4>
+       Atendimento
+      </h4>
+      <p>
+       ✉ contato@bragacafe.com.br
+      </p>
+      <p>
+       ◷ Segunda a sexta &middot; 8h &agrave;s 18h
+      </p>
+      <p>
+       📍 Brasil
+      </p>
+      <a href="#" onclick="openAdmin();return false">
+       Acesso administrativo
+      </a>
+     </div>
+     <div>
+      <h4>
+       Novidades do campo
+      </h4>
+      <p>
+       Receba novidades, lan&ccedil;amentos e hist&oacute;rias sobre nossos caf&eacute;s.
+      </p>
+      <form onsubmit="subscribe(event)">
+       <div class="cep-row">
+        <input id="newsletterEmail" placeholder="Seu e-mail" required="" type="email"/>
+        <button class="btn btn-primary">
+         &rarr;
+        </button>
+       </div>
+      </form>
+      <p id="newsletterMsg">
+      </p>
+     </div>
+    </div>
+    <div class="copyright">
+     <span>
+      &copy; 2026 Braga Caf&eacute;. Todos os direitos reservados.
+     </span>
+     <span>
+      Feito com cuidado, do campo &agrave; sua x&iacute;cara.
+     </span>
+    </div>
+   </footer>
+  </div>
+  <div class="modal-backdrop" id="modal" onclick="if(event.target===this)closeModal()">
+   <div class="modal">
+    <button class="modal-close" onclick="closeModal()">
+     &times;
+    </button>
+    <div id="modalContent">
+    </div>
+   </div>
+  </div>
+  <div class="admin-screen" id="adminScreen">
+   <div class="admin-top">
+    <div class="brand">
+     <span aria-label="Logo Braga Caf&eacute;" class="brand-mark">
+      <svg aria-hidden="true" role="img" viewbox="0 0 48 48">
+       <path d="M24 5c-8 8-12 15-12 22a12 12 0 0 0 24 0C36 20 32 13 24 5Z" fill="none" stroke="currentColor" stroke-width="1.8">
+       </path>
+       <path d="M24 12c-4 6-6 10-6 15a6 6 0 0 0 12 0c0-5-2-9-6-15Z" fill="none" stroke="currentColor" stroke-width="1.5">
+       </path>
+       <path d="M9 39c5-4 10-5 15-3 5 2 10 1 15-3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8">
+       </path>
+      </svg>
+     </span>
+     <span>
+      <span class="brand-name">
+       BRAGA CAF&Eacute;
+      </span>
+      <span class="brand-tag">
+       Painel administrativo
+      </span>
+     </span>
+    </div>
+    <div>
+     <button class="btn btn-outline" onclick="backToStore()">
+      Voltar &agrave; loja
+     </button>
+     <button class="btn btn-primary" onclick="logoutAdmin()">
+      Sair
+     </button>
+    </div>
+   </div>
+   <div class="admin-layout">
+    <div class="eyebrow">
+     VIS&Atilde;O GERAL
+    </div>
+    <h1 class="serif">
+     Painel administrativo
+    </h1>
+    <p class="muted">
+     Sess&atilde;o administrativa autenticada pelo Firebase. As permiss&otilde;es reais s&atilde;o aplicadas pelas regras do Firestore.
+    </p>
+    <div class="admin-grid">
+     <div class="stat">
+      <small>
+       Produtos cadastrados
+      </small>
+      <strong id="statProducts">
+       &mdash;
+      </strong>
+     </div>
+     <div class="stat">
+      <small>
+       Pedidos registrados
+      </small>
+      <strong id="statOrders">
+       &mdash;
+      </strong>
+     </div>
+     <div class="stat">
+      <small>
+       Itens no estoque
+      </small>
+      <strong id="statStock">
+       &mdash;
+      </strong>
+     </div>
+     <div class="stat">
+      <small>
+       Inscritos na newsletter
+      </small>
+      <strong id="statNews">
+       &mdash;
+      </strong>
+     </div>
+    </div>
+    <div class="admin-panel">
+     <h3>
+      Produtos da loja
+     </h3>
+     <div class="admin-actions">
+      <button class="btn btn-primary" onclick="productForm()">
+       + Novo produto
+      </button>
+      <button class="btn btn-light" onclick="exportData()">
+       Exportar dados (JSON)
+      </button>
+      <button class="btn btn-light" onclick="resetDemo()">
+       Restaurar demonstra&ccedil;&atilde;o
+      </button>
+     </div>
+     <div class="admin-actions admin-extra-actions">
+      <button class="btn btn-light" onclick="exportProductsCsv()" type="button">
+       Exportar produtos CSV
+      </button>
+      <button class="btn btn-light" onclick="printAdminReport()" type="button">
+       Imprimir relat&oacute;rio
+      </button>
+     </div>
+     <div id="adminProducts">
+     </div>
+     <div class="stock-alerts" id="stockAlerts">
+     </div>
+    </div>
+    <div class="admin-panel">
+     <h3>
+      Pedidos recebidos
+     </h3>
+     <div class="order-tools">
+      <input aria-label="Buscar pedidos" id="orderSearch" oninput="renderAdminOrders()" placeholder="Buscar por c&oacute;digo ou cliente" type="search"/>
+      <select aria-label="Filtrar pedidos por status" id="orderStatusFilter" onchange="renderAdminOrders()">
+       <option value="">
+        Todos os status
+       </option>
+       <option>
+        Recebido
+       </option>
+       <option>
+        Em prepara&ccedil;&atilde;o
+       </option>
+       <option>
+        Enviado
+       </option>
+       <option>
+        Conclu&iacute;do
+       </option>
+       <option>
+        Cancelado
+       </option>
+      </select>
+      <button class="btn btn-light" onclick="exportOrdersCsv()" type="button">
+       Exportar pedidos CSV
+      </button>
+     </div>
+     <div id="adminOrders">
+     </div>
+    </div>
+    <div class="admin-panel" id="storeSettingsPanel">
+     <h3>
+      Personalizar a loja
+     </h3>
+     <p class="muted">
+      Altere a identidade visual, a hist&oacute;ria da marca e as informa&ccedil;&otilde;es que aparecem na p&aacute;gina inicial. Use links HTTPS para imagens.
+     </p>
+     <form id="storeSettingsForm" onsubmit="saveStoreSettings(event)">
+      <div class="field">
+       <label>
+        Nome da marca
+       </label>
+       <input maxlength="50" name="brandName" placeholder="BRAGA CAF&Eacute;"/>
+      </div>
+      <div class="field">
+       <label>
+        Slogan
+       </label>
+       <input maxlength="90" name="brandTag" placeholder="Do campo &agrave; sua x&iacute;cara."/>
+      </div>
+      <div class="field">
+       <label>
+        Logo (URL de imagem)
+       </label>
+       <input name="logoUrl" placeholder="https://.../logo.png" type="url"/>
+      </div>
+      <div class="field">
+       <label>
+        T&iacute;tulo principal da p&aacute;gina inicial
+       </label>
+       <input maxlength="120" name="heroTitle" placeholder="Do campo &agrave; sua x&iacute;cara."/>
+      </div>
+      <div class="field">
+       <label>
+        Texto principal da p&aacute;gina inicial
+       </label>
+       <textarea maxlength="500" name="heroText" placeholder="Apresenta&ccedil;&atilde;o da loja..." rows="3"></textarea>
+      </div>
+      <div class="field">
+       <label>
+        Faixa de an&uacute;ncio no topo
+       </label>
+       <input maxlength="180" name="announcement" placeholder="Frete especial para todo o Brasil"/>
+      </div>
+      <div class="field">
+       <label>
+        T&iacute;tulo da hist&oacute;ria
+       </label>
+       <input maxlength="120" name="storyTitle" placeholder="Tradi&ccedil;&atilde;o, origem e amor pelo caf&eacute;."/>
+      </div>
+      <div class="field">
+       <label>
+        Texto da hist&oacute;ria
+       </label>
+       <textarea maxlength="1200" name="storyText" placeholder="Conte a hist&oacute;ria da Braga Caf&eacute;..." rows="4"></textarea>
+      </div>
+      <div class="field">
+       <label>
+        Imagem da hist&oacute;ria (URL)
+       </label>
+       <input name="storyImage" placeholder="https://.../historia.jpg" type="url"/>
+      </div>
+      <div class="field">
+       <label>
+        E-mail de contato
+       </label>
+       <input name="contactEmail" placeholder="contato@seudominio.com" type="email"/>
+      </div>
+      <div class="admin-actions">
+       <button class="btn btn-primary" type="submit">
+        Salvar personaliza&ccedil;&atilde;o
+       </button>
+       <button class="btn btn-light" onclick="resetStoreSettings()" type="button">
+        Restaurar padr&atilde;o
+       </button>
+      </div>
+     </form>
+    </div>
+    <div class="admin-panel" id="teamAdminPanel">
+     <h3>
+      Equipe e permiss&otilde;es
+     </h3>
+     <p class="muted">
+      Cadastre o Gmail, defina uma senha inicial e escolha quais &aacute;reas cada pessoa poder&aacute; acessar ou alterar. O Firebase Authentication protege as senhas; elas n&atilde;o ficam vis&iacute;veis no painel.
+     </p>
+     <form id="teamInviteForm" onsubmit="inviteTeamMember(event)">
+      <div class="field">
+       <label>
+        E-mail do novo membro
+       </label>
+       <input name="email" placeholder="pessoa@exemplo.com" required="" type="email"/>
+      </div>
+      <div class="field">
+       <label>
+        Nome (opcional)
+       </label>
+       <input name="name" placeholder="Nome da pessoa"/>
+      </div>
+      <div class="field">
+       <label>
+        Senha inicial
+       </label>
+       <input autocomplete="new-password" minlength="6" name="password" placeholder="M&iacute;nimo de 6 caracteres" required="" type="password"/>
+      </div>
+      <p class="muted">
+       A senha &eacute; enviada diretamente ao Firebase Authentication pelo servidor e nunca &eacute; salva no Firestore.
+      </p>
+      <div class="field">
+       <label>
+        Permiss&otilde;es
+       </label>
+       <div class="permission-grid">
+        <label>
+         <input checked="" name="productsView" type="checkbox"/>
+         Ver produtos
+        </label>
+        <label>
+         <input name="productsEdit" type="checkbox"/>
+         Cadastrar/editar/excluir produtos
+        </label>
+        <label>
+         <input checked="" name="ordersView" type="checkbox"/>
+         Ver pedidos
+        </label>
+        <label>
+         <input name="ordersEdit" type="checkbox"/>
+         Alterar status dos pedidos
+        </label>
+        <label>
+         <input name="reportsView" type="checkbox"/>
+         Ver relat&oacute;rios
+        </label>
+        <label>
+         <input name="storeEdit" type="checkbox"/>
+         Editar hist&oacute;ria, logo e informa&ccedil;&otilde;es da loja
+        </label>
+        <label>
+         <input name="teamManage" type="checkbox"/>
+         Gerenciar equipe
+        </label>
+       </div>
+      </div>
+      <button class="btn btn-primary">
+       Cadastrar acesso
+      </button>
+     </form>
+     <div id="teamMembersList" style="margin-top:18px">
+      <p class="muted">
+       Fa&ccedil;a login como administrador para carregar a equipe.
+      </p>
+     </div>
+    </div>
+    <div class="admin-panel">
+     <h3>
+      Prepara&ccedil;&atilde;o para Firebase
+     </h3>
+     <p class="muted">
+      A autentica&ccedil;&atilde;o usa Firebase Authentication, exige e-mail verificado e permiss&otilde;es atribu&iacute;das no servidor. Antes de publicar, configure regras do Firestore para que somente administradores leiam/alterem produtos e pedidos; clientes s&oacute; podem criar pedidos por Cloud Function validada. N&atilde;o permita que o navegador defina pre&ccedil;o, estoque, status de pagamento ou total. O checkout precisa da Cloud Function conectada ao provedor de pagamento e webhook assinado.
+     </p>
+    </div>
+   </div>
+  </div>
+  <script>
+   const DEFAULT_PRODUCTS=[
+{id:1,name:'Café Tradicional',desc:'Sabor intenso e equilibrado · 250g',price:39.90,stock:35,tag:'Clássico',img:'https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=900&q=85'},
+{id:2,name:'Café Gourmet',desc:'Aroma marcante e notas delicadas · 250g',price:49.90,stock:24,tag:'Mais pedido',img:'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=900&q=85'},
+{id:3,name:'Café Especial',desc:'Grãos selecionados para uma xícara única · 250g',price:59.90,stock:18,tag:'Especial',img:'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=85'},
+{id:4,name:'Kit Presente',desc:'Uma experiência especial para presentear',price:89.90,stock:12,tag:'Presente',img:'https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?auto=format&fit=crop&w=900&q=85'}
+];
+const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
+let products=read('braga_products',DEFAULT_PRODUCTS),cart=read('braga_cart',[]),orders=read('braga_orders',[]),news=read('braga_news',[]);
+const money=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function save(){localStorage.setItem('braga_products',JSON.stringify(products));
+localStorage.setItem('braga_cart',JSON.stringify(cart));
+localStorage.setItem('braga_orders',JSON.stringify(orders));
+localStorage.setItem('braga_news',JSON.stringify(news))}
+function renderProducts(filter=''){const grid=document.getElementById('productGrid');
+const list=products.filter(p=>(p.name+' '+p.desc).toLowerCase().includes(filter.toLowerCase()));
+grid.innerHTML=list.map(p=>`<article class="product"><div class="product-img" style="background-image:url('${safe(p.img)}')"><span class="tag">${safe(p.tag||'Braga Café')}</span></div><div class="product-body"><h3>${safe(p.name)}</h3><p>${safe(p.desc)}</p><div class="product-bottom"><span class="price">${money(Number(p.price))}</span><button class="add" onclick="addCart(${p.id})" ${p.stock<=0?'disabled':''}>${p.stock<=0?'Indisponível':'＋ Adicionar'}</button></div></div></article>`).join('')||'<p>Nenhum produto encontrado.</p>'}
+function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function addCart(id){const p=products.find(x=>x.id===id);if(!p||p.stock<=0)return;const item=cart.find(x=>x.id===id);if(item)item.qty=Math.min(item.qty+1,p.stock);else cart.push({id,qty:1});save();updateCart();toast('Produto adicionado ao carrinho.')}
+function updateCart(){document.getElementById('cartCount').textContent=cart.reduce((s,x)=>s+x.qty,0)}
+function openCart(){const lines=cart.map(x=>{const p=products.find(y=>y.id===x.id);return p?`<div class="cart-line"><div style="display:flex;align-items:center;gap:11px;min-width:0"><img src="${safe(p.img)}" alt="" style="width:58px;height:58px;object-fit:cover;border-radius:9px;background:#e6d2b7"><div><b>${safe(p.name)}</b><small>${money(p.price)} cada · ${x.qty} unidade(s)</small></div></div><div class="qty"><button aria-label="Diminuir" onclick="changeQty(${p.id},-1)">−</button><b>${x.qty}</b><button aria-label="Aumentar" onclick="changeQty(${p.id},1)">+</button></div></div>`:''}).join('');const total=cart.reduce((s,x)=>s+(products.find(p=>p.id===x.id)?.price||0)*x.qty,0);showModal(`<h2>Seu carrinho <span style="font:12px 'DM Sans';color:#927657">(${cart.reduce((s,x)=>s+x.qty,0)} itens)</span></h2>${lines||'<p class="muted">Seu carrinho ainda está vazio. Escolha seu café favorito para começar.</p>'}<div class="cart-summary"><div style="display:flex;justify-content:space-between;font-size:13px;margin:5px 0"><span>Subtotal</span><b>${money(total)}</b></div><p class="muted">O frete será calculado conforme a modalidade escolhida na finalização. Retirada na loja não tem frete.</p><div style="display:flex;justify-content:space-between;font-size:17px;margin-top:12px;padding-top:10px;border-top:1px solid #dfc8aa"><b>Total dos produtos</b><b>${money(total)}</b></div></div><button class="btn btn-primary" style="width:100%" onclick="checkout()" ${!cart.length?'disabled':''}>Finalizar compra →</button><button class="btn btn-light" style="width:100%;margin-top:8px" onclick="closeModal()">Continuar comprando</button>`)}
+function changeQty(id,d){const x=cart.find(i=>i.id===id),p=products.find(i=>i.id===id);if(!x)return;x.qty+=d;if(x.qty<=0)cart=cart.filter(i=>i.id!==id);else if(x.qty>p.stock)x.qty=p.stock;save();updateCart();openCart()}
+function checkout(){if(!window.bragaFirebase?.ready){toast('Aguarde a conexão com o Firebase.');return}if(!window.bragaFirebase.currentUser){openAccount('checkout');toast('Entre ou crie sua conta para finalizar o pedido.');return}const total=cart.reduce((s,x)=>s+(products.find(p=>p.id===x.id)?.price||0)*x.qty,0);const user=window.bragaFirebase.currentUser;showModal(`<h2>Finalizar compra</h2><p class="muted">Conectado como ${safe(user.email)}. Escolha como deseja receber seu pedido.</p><form onsubmit="placeOrder(event)"><div class="field"><label>Nome completo</label><input name="name" autocomplete="name" required></div><div class="field"><label>WhatsApp</label><input name="phone" autocomplete="tel" required></div><div class="checkout-methods"><label class="checkout-method"><input type="radio" name="deliveryMethod" value="delivery" checked onchange="toggleDeliveryFields()"><span><b>Receber em casa</b><small>Frete conforme região</small></span></label><label class="checkout-method"><input type="radio" name="deliveryMethod" value="pickup" onchange="toggleDeliveryFields()"><span><b>Retirar na loja</b><small>Sem frete</small></span></label></div><div id="deliveryFields"><div class="field"><label>CEP</label><input name="cep" id="checkoutCep" inputmode="numeric" maxlength="9" placeholder="00000-000" oninput="maskCep(this)"></div><div class="field"><label>Endereço, número e complemento</label><input name="address" autocomplete="street-address"></div></div><div id="pickupInfo" class="pickup-info" hidden>Você escolheu retirar na loja. Nenhum frete será cobrado. A loja combinará a disponibilidade e o horário de retirada pelo WhatsApp.</div><div class="field"><label>Observações (opcional)</label><textarea name="notes" rows="2"></textarea></div><div class="cart-summary"><div class="total" style="padding:3px 0"><span>Produtos</span><span>${money(total)}</span></div><div class="total" style="padding:3px 0"><span>Frete</span><span id="checkoutFreight">A confirmar</span></div><p class="muted">Este checkout registra a solicitação do pedido. Não realiza cobrança online.</p></div><div class="checkout-note">Ao confirmar, você envia seu pedido à Braga Café. ${'Nenhum pagamento será efetuado nesta versão.'}</div><button class="btn btn-primary" id="placeOrderBtn" style="width:100%;margin-top:14px">Confirmar pedido →</button></form>`);toggleDeliveryFields()}
+function toggleDeliveryFields(){const pickup=document.querySelector('input[name="deliveryMethod"]:checked')?.value==='pickup';const fields=document.getElementById('deliveryFields');const info=document.getElementById('pickupInfo');const freight=document.getElementById('checkoutFreight');if(fields)fields.hidden=pickup;if(info)info.hidden=!pickup;if(freight)freight.textContent=pickup?'Grátis — retirada na loja':'A confirmar';const cep=document.querySelector('[name="cep"]'),address=document.querySelector('[name="address"]');if(cep)cep.required=!pickup;if(address)address.required=!pickup}
+async function placeOrder(e){e.preventDefault();const user=window.bragaFirebase?.currentUser;if(!user){toast('Entre na sua conta antes de confirmar.');openAccount('checkout');return}const btn=document.getElementById('placeOrderBtn');btn.classList.add('loading-btn');btn.textContent='Registrando pedido…';const f=new FormData(e.target);const items=cart.map(x=>{const p=products.find(y=>y.id===x.id);return{name:p.name,qty:x.qty,price:p.price,productId:String(p.id)}});const subtotal=items.reduce((s,x)=>s+x.qty*x.price,0);const deliveryMethod=f.get('deliveryMethod');const freight=deliveryMethod==='pickup'?0:(subtotal>=199?0:19.90);const order={id:'BC-'+Date.now().toString().slice(-7),date:new Date().toLocaleString('pt-BR'),createdAt:new Date().toISOString(),customer:f.get('name'),email:user.email,customerUid:user.uid,phone:f.get('phone'),deliveryMethod,freight,cep:deliveryMethod==='pickup'?'':f.get('cep'),address:deliveryMethod==='pickup'?'Retirada na loja':f.get('address'),notes:f.get('notes'),items,subtotal,total:subtotal+freight,status:'Recebido'};try{await window.bragaFirebase.addOrder(order);cart=[];save();updateCart();closeModal();renderProducts();toast('Pedido enviado! Código: '+order.id); }catch(err){btn.classList.remove('loading-btn');btn.textContent='Tentar novamente';toast(err.message||'Não foi possível salvar o pedido.');console.error(err)}}
+function maskCep(el){let v=el.value.replace(/\D/g,'').slice(0,8);if(v.length>5)v=v.slice(0,5)+'-'+v.slice(5);el.value=v}
+function openAccount(next=''){const user=window.bragaFirebase?.currentUser;if(user){showCustomerOrders();return}showModal(`<h2>Minha conta</h2><p class="muted">Crie sua conta com Gmail e uma senha escolhida por você. Depois poderá acompanhar seus pedidos por aqui.</p><div class="account-tabs"><button class="btn btn-primary" type="button" onclick="showAccountForm('login','${next}')">Entrar</button><button class="btn btn-light" type="button" onclick="showAccountForm('register','${next}')">Criar conta</button></div><div id="accountFormArea"></div>`);showAccountForm('login',next)}
+function showAccountForm(mode='login',next=''){const host=document.getElementById('accountFormArea');if(!host)return;host.innerHTML=`<form onsubmit="submitCustomerAuth(event,'${mode}','${next}')"><div class="field"><label>Gmail / E-mail</label><input name="email" type="email" autocomplete="email" placeholder="voce@gmail.com" required></div>${mode==='register'?'<div class="field"><label>Nome completo</label><input name="name" autocomplete="name" required></div>':''}<div class="field"><label>Senha</label><input name="password" type="password" minlength="6" autocomplete="${mode==='register'?'new-password':'current-password'}" placeholder="Mínimo de 6 caracteres" required></div><button class="btn btn-primary" style="width:100%" id="customerAuthBtn">${mode==='register'?'Criar minha conta':'Entrar na minha conta'}</button></form>${mode==='login'?'<button class="btn btn-light" style="width:100%;margin-top:8px" onclick="customerPasswordReset()">Esqueci minha senha</button>':''}<p class="muted" id="customerAuthMessage">A senha é gerenciada com segurança pelo Firebase Authentication.</p>`}
+async function submitCustomerAuth(e,mode,next){e.preventDefault();const f=new FormData(e.target);const btn=document.getElementById('customerAuthBtn');btn.disabled=true;btn.textContent='Aguarde…';try{if(!window.bragaFirebase?.ready)throw new Error('Firebase indisponível.');if(mode==='register'){await window.bragaFirebase.registerCustomer(f.get('name').trim(),f.get('email').trim(),f.get('password'));toast('Conta criada com sucesso!');}else{await window.bragaFirebase.signInCustomer(f.get('email').trim(),f.get('password'));}if(next==='checkout'&&cart.length){checkout();return}await showCustomerOrders()}catch(err){const msg=err.code==='auth/email-already-in-use'?'Este e-mail já possui cadastro. Entre na sua conta.':err.code==='auth/weak-password'?'Escolha uma senha com pelo menos 6 caracteres.':err.code==='auth/invalid-credential'?'E-mail ou senha incorretos.':err.message||'Não foi possível acessar sua conta.';document.getElementById('customerAuthMessage').textContent=msg;btn.disabled=false;btn.textContent=mode==='register'?'Criar minha conta':'Entrar na minha conta'}}
+async function customerPasswordReset(){const email=document.querySelector('#accountFormArea input[name="email"]')?.value?.trim();if(!email){toast('Digite seu e-mail primeiro.');return}try{await window.bragaFirebase.resetPassword(email);toast('Se o e-mail estiver cadastrado, você receberá a recuperação de senha.')}catch(err){toast('Não foi possível enviar a recuperação.')}}
+async function showCustomerOrders(){const user=window.bragaFirebase?.currentUser;if(!user){openAccount();return}try{const found=await window.bragaFirebase.getMyOrders();showModal(`<h2>Olá, ${safe(user.displayName||user.email)}</h2><p class="muted">Seus pedidos e atualizações em um só lugar.</p><div class="account-orders">${found.length?found.map(o=>`<article class="account-order"><div class="account-order-head"><b>${safe(o.orderCode||o.id||'Pedido')}</b><strong>${money(Number(o.total||0))}</strong></div><small>${safe(o.date||o.createdAt||'')} · ${safe(o.status||'Recebido')}</small><small>${o.deliveryMethod==='pickup'?'Retirada na loja · Sem frete':'Entrega · Frete '+money(Number(o.freight||0))}</small><small>${(o.items||[]).map(i=>`${safe(i.name)} × ${Number(i.qty||0)}`).join(' · ')}</small></article>`).join(''):'<p class="muted">Você ainda não possui pedidos.</p>'}</div><button class="btn btn-light" style="width:100%;margin-top:14px" onclick="logoutCustomer()">Sair da conta</button>`)}catch(err){toast('Não foi possível carregar seus pedidos. Confira as regras do Firestore.');console.error(err)}}
+async function logoutCustomer(){await window.bragaFirebase.signOut();closeModal();toast('Você saiu da sua conta.')}
+async function autoFillCep(input,prefix){
+ const cep=input.value.replace(/\D/g,'');
+ if(cep.length!==8)return;
+ const status=document.getElementById(prefix+'CepStatus');
+ if(status)status.textContent='Buscando endereço…';
+ try{
+  const r=await fetch('https://viacep.com.br/ws/'+cep+'/json/');
+  if(!r.ok)throw Error('Falha na consulta');
+  const d=await r.json();if(d.erro)throw Error('CEP não encontrado');
+  const set=(id,value)=>{const el=document.getElementById(prefix+id);if(el&&!el.value)el.value=value||''};
+  set('Street',d.logradouro);set('District',d.bairro);set('City',d.localidade);set('State',d.uf);
+  if(status)status.textContent=[d.logradouro,d.bairro,d.localidade,d.uf].filter(Boolean).join(' · ')||'CEP localizado. Complete o endereço.';
+ }catch(err){if(status)status.textContent='CEP não localizado. Preencha o endereço manualmente.'}
+}
+
+function calculateShipping(){const input=document.getElementById('cepInput'),cep=input.value.replace(/\D/g,'');const out=document.getElementById('cepResult');if(cep.length!==8){out.textContent='Digite um CEP válido com 8 números.';return}out.textContent='Consultando CEP…';fetch('https://viacep.com.br/ws/'+cep+'/json/').then(r=>r.json()).then(d=>{if(d.erro)throw Error();const fee=cart.reduce((s,x)=>s+(products.find(p=>p.id===x.id)?.price||0)*x.qty,0)>=199?0:19.90;out.textContent=`${d.localidade}/${d.uf} · ${fee===0?'Frete grátis (simulação)':money(fee)+' (estimativa)'} · Prazo e valor finais dependem da transportadora.`}).catch(()=>out.textContent='Não foi possível localizar esse CEP. Confira os números e tente novamente.')}
+document.getElementById('cepInput').addEventListener('input',e=>{let v=e.target.value.replace(/\D/g,'').slice(0,8);if(v.length>5)v=v.slice(0,5)+'-'+v.slice(5);e.target.value=v});
+function subscribe(e){e.preventDefault();const v=document.getElementById('newsletterEmail').value.toLowerCase();if(!news.includes(v))news.push(v);save();document.getElementById('newsletterMsg').textContent='Obrigado! Seu e-mail foi registrado neste navegador.';e.target.reset()}
+function showModal(html){document.getElementById('modalContent').innerHTML=html;document.getElementById('modal').classList.add('open')}function closeModal(){document.getElementById('modal').classList.remove('open')}
+function toast(msg){const t=document.createElement('div');t.textContent=msg;t.style='position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#241208;color:#fff1df;padding:13px 20px;border-radius:30px;z-index:100;box-shadow:0 8px 25px #0004;font-size:12px';document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
+function openAdmin(){showModal(`<h2>Área administrativa</h2><p class="muted">Acesso protegido pelo Firebase Authentication e por uma permissão administrativa verificada no servidor. Apenas o e-mail autorizado poderá entrar.</p><form onsubmit="loginAdmin(event)"><div class="field"><label>E-mail</label><input name="user" type="email" autocomplete="username" placeholder="seuemail@exemplo.com" required></div><div class="field"><label>Senha do Firebase</label><input name="pass" type="password" autocomplete="current-password" required></div><button class="btn btn-primary" id="adminLoginBtn" style="width:100%">Entrar com segurança</button></form><button class="btn btn-light" style="width:100%;margin-top:9px" onclick="sendAdminPasswordReset()">Esqueci minha senha</button><p class="muted" id="adminLoginHint">O acesso local foi desativado. Configure o Firebase para entrar.</p>`)}
+async function loginAdmin(e){e.preventDefault();const f=new FormData(e.target),btn=document.getElementById('adminLoginBtn');if(!window.bragaFirebase?.ready){toast('Firebase indisponível. Não é permitido entrar em modo local.');return}btn.disabled=true;btn.textContent='Verificando acesso…';try{await window.bragaFirebase.signIn(f.get('user').trim(),f.get('pass'));closeModal();document.getElementById('store').classList.add('hidden');document.getElementById('adminScreen').classList.add('active');applyAdminPermissions();renderAdmin()}catch(err){toast(err.message||'Não foi possível autenticar.');console.error(err);btn.disabled=false;btn.textContent='Entrar com segurança'}}
+async function sendAdminPasswordReset(){const email=document.querySelector('#modalContent input[name="user"]')?.value?.trim();if(!email){toast('Informe seu e-mail primeiro.');return}try{if(!window.bragaFirebase?.ready)throw new Error('Firebase indisponível.');await window.bragaFirebase.resetPassword(email);toast('Se a conta existir, enviaremos as instruções de recuperação.')}catch(err){toast('Não foi possível solicitar a recuperação agora.')}}
+function backToStore(){document.getElementById('adminScreen').classList.remove('active');document.getElementById('store').classList.remove('hidden')}
+async function logoutAdmin(){try{if(window.bragaFirebase?.ready)await window.bragaFirebase.signOut()}finally{backToStore()}}
+const TEAM_PERMISSIONS=['productsView','productsEdit','ordersView','ordersEdit','reportsView','storeEdit','teamManage'];
+async function teamApi(action,payload={}){const api=window.bragaFirebase;if(!api?.ready||!api.currentUser)throw new Error('Entre novamente como administrador.');if(!window.BRAGA_ADMIN_API_URL)throw new Error('A função segura de equipe ainda não foi configurada no servidor.');const token=await api.currentUser.getIdToken(true);const response=await fetch(window.BRAGA_ADMIN_API_URL,{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},body:JSON.stringify({action,...payload})});const data=await response.json().catch(()=>({}));if(!response.ok)throw new Error(data.error||'Falha ao comunicar com o servidor.');return data}
+function getTeamPermissions(form){return Object.fromEntries(TEAM_PERMISSIONS.map(k=>[k,!!form.elements[k]?.checked]))}
+async function inviteTeamMember(e){e.preventDefault();const form=e.target,fd=new FormData(form);const permissions=getTeamPermissions(form);if(!Object.values(permissions).some(Boolean)){toast('Selecione ao menos uma permissão.');return}try{const result=await teamApi('invite',{email:String(fd.get('email')).trim().toLowerCase(),name:String(fd.get('name')||'').trim(),password:String(fd.get('password')||''),permissions});toast(result.message||'Convite enviado.');form.reset();await loadTeamMembers()}catch(err){toast(err.message)}}
+async function updateTeamMember(uid,email){const form=document.getElementById('perm-'+uid);if(!form)return;try{await teamApi('setPermissions',{uid,email,permissions:getTeamPermissions(form)});toast('Permissões atualizadas.')}catch(err){toast(err.message)}}
+async function removeTeamMember(uid,email){if(!confirm('Revogar o acesso de '+email+'?'))return;try{await teamApi('revoke',{uid,email});toast('Acesso revogado.');await loadTeamMembers()}catch(err){toast(err.message)}}
+async function loadTeamMembers(){const host=document.getElementById('teamMembersList');if(!host||!window.bragaFirebase?.currentUser)return;try{const data=await teamApi('list');const members=data.members||[];host.innerHTML=members.length?members.map(m=>`<div class="admin-panel"><b>${safe(m.email)}</b><form id="perm-${safe(m.uid)}" onsubmit="event.preventDefault();updateTeamMember('${safe(m.uid)}','${safe(m.email)}')"><div class="permission-grid">${TEAM_PERMISSIONS.map(k=>`<label><input type="checkbox" name="${k}" ${m.permissions?.[k]?'checked':''}> ${({productsView:'Ver produtos',productsEdit:'Editar produtos',ordersView:'Ver pedidos',ordersEdit:'Alterar pedidos',reportsView:'Ver relatórios',storeEdit:'Editar história, logo e informações da loja',teamManage:'Gerenciar equipe'})[k]}</label>`).join('')}</div><button class="small-btn">Salvar permissões</button><button type="button" class="small-btn danger" onclick="removeTeamMember('${safe(m.uid)}','${safe(m.email)}')">Revogar acesso</button></form></div>`).join(''):'<p class="muted">Nenhum membro adicional cadastrado.</p>'}catch(err){host.innerHTML='<p class="muted">'+safe(err.message)+'</p>'}}
+function applyAdminPermissions(){const user=window.bragaFirebase?.currentUser;if(!user)return;user.getIdTokenResult(true).then(({claims})=>{const perms=claims.permissions||{};const master=claims.superAdmin===true||(!claims.permissions&&claims.admin===true);const allow=(key)=>master||perms[key]===true;const products=document.querySelector('#adminProducts')?.closest('.admin-panel');const orders=document.querySelector('#adminOrders')?.closest('.admin-panel');const team=document.getElementById('teamAdminPanel');const charts=document.getElementById('adminCharts');const settings=document.getElementById('storeSettingsPanel');if(settings)settings.classList.toggle('hidden',!allow('storeEdit'));if(products)products.classList.toggle('hidden',!allow('productsView')&&!allow('productsEdit'));const productActions=products?.querySelector('.admin-actions');if(productActions)productActions.classList.toggle('hidden',!allow('productsEdit'));if(orders)orders.classList.toggle('hidden',!allow('ordersView')&&!allow('ordersEdit'));if(team)team.classList.toggle('hidden',!allow('teamManage'));if(charts)charts.classList.toggle('hidden',!allow('reportsView'));document.querySelectorAll('#adminProducts .small-btn').forEach(b=>b.classList.toggle('hidden',!allow('productsEdit')));document.querySelectorAll('#adminOrders select').forEach(b=>b.disabled=!allow('ordersEdit'));const create=document.querySelector('#teamInviteForm');if(create)create.classList.toggle('hidden',!allow('teamManage'));}).catch(console.error)}
+function renderAdmin(){loadTeamMembers();document.getElementById('statProducts').textContent=products.length;document.getElementById('statOrders').textContent=orders.length;document.getElementById('statStock').textContent=products.reduce((s,p)=>s+Number(p.stock||0),0);document.getElementById('statNews').textContent=news.length;document.getElementById('adminProducts').innerHTML=`<table class="admin-table"><thead><tr><th>Produto</th><th>Preço</th><th>Estoque</th><th>Ações</th></tr></thead><tbody>${products.map(p=>`<tr><td>${safe(p.name)}</td><td>${money(Number(p.price))}</td><td>${p.stock}</td><td><button class="small-btn" onclick="productForm(${p.id})">Editar</button><button class="small-btn danger" onclick="deleteProduct(${p.id})">Excluir</button></td></tr>`).join('')}</tbody></table>`;document.getElementById('adminOrders').innerHTML=orders.length?`<table class="admin-table"><thead><tr><th>Código</th><th>Cliente</th><th>Data</th><th>Total</th><th>Status</th></tr></thead><tbody>${orders.map(o=>`<tr><td>${o.id}</td><td>${safe(o.customer)}</td><td>${o.date}</td><td>${money(o.total)}</td><td><select onchange="changeStatus('${o.id}',this.value)">${['Recebido','Em preparação','Enviado','Concluído','Cancelado'].map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join('')}</tbody></table>`:'<p class="muted">Ainda não há pedidos registrados.</p>'}
+
+function drawAdminCharts(){
+ const host=document.querySelector('.admin-layout');if(!host)return;
+ let wrap=document.getElementById('adminCharts');
+ if(!wrap){
+  wrap=document.createElement('div');wrap.id='adminCharts';wrap.className='chart-grid';
+  wrap.innerHTML='<section class="chart-card"><h3>Faturamento por dia</h3><p>Últimos 7 dias · com base nos pedidos carregados</p><canvas id="revenueChart" width="700" height="240"></canvas></section><section class="chart-card"><h3>Pedidos por status</h3><p>Distribuição dos pedidos registrados</p><canvas id="statusChart" width="420" height="240"></canvas></section>';
+  const grid=host.querySelector('.admin-grid');grid?.insertAdjacentElement('afterend',wrap);
+ }
+ let guide=document.getElementById('salesGuide');
+ if(!guide){
+  guide=document.createElement('section');guide.id='salesGuide';guide.className='admin-panel';
+  guide.innerHTML='<h3>Central de operação de vendas</h3><div class="admin-guide"><div class="guide-step"><b>1. Conferir pagamento</b><p>Verifique no painel do intermediador se o PIX ou cartão foi aprovado. Não marque como pago apenas porque o cliente enviou um comprovante.</p></div><div class="guide-step"><b>2. Separar o pedido</b><p>Confira os itens, quantidades e endereço. Atualize o status para “Em preparação” somente após validar o pagamento.</p></div><div class="guide-step"><b>3. Enviar e concluir</b><p>Embale o produto, registre o código de rastreio no sistema de pedidos e atualize para “Enviado”. Marque “Concluído” após a entrega.</p></div></div><p class="muted" style="margin-top:14px">Importante: configure a função de pagamento no servidor e um webhook assinado para atualizar o status automaticamente. Nunca coloque tokens secretos do provedor neste HTML.</p>';
+  host.appendChild(guide);
+ }
+ const drawBars=(canvas,labels,values)=>{
+  if(!canvas)return;const ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height;ctx.clearRect(0,0,w,h);
+  const max=Math.max(1,...values),left=38,bottom=34,top=15,usable=h-top-bottom,step=(w-left-15)/Math.max(1,values.length);
+  ctx.strokeStyle='#e8d8c2';ctx.lineWidth=1;for(let i=0;i<4;i++){let y=top+usable*i/3;ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(w-8,y);ctx.stroke()}
+  values.forEach((v,i)=>{const bh=v/max*(usable-8),x=left+i*step+step*.2,y=top+usable-bh;ctx.fillStyle='#b8792d';ctx.beginPath();ctx.roundRect(x,y,step*.58,bh,5);ctx.fill();ctx.fillStyle='#765d43';ctx.font='11px sans-serif';ctx.textAlign='center';ctx.fillText(labels[i],x+step*.29,h-12);if(v>0)ctx.fillText(v.toLocaleString('pt-BR',{maximumFractionDigits:0}),x+step*.29,Math.max(12,y-5))});
+ };
+ const now=new Date(),days=[];for(let i=6;i>=0;i--){const d=new Date(now);d.setDate(now.getDate()-i);days.push(d)}
+ const revenue=days.map(d=>orders.filter(o=>{const dt=new Date(o.createdAt||o.date);return !isNaN(dt)&&dt.toDateString()===d.toDateString()&&o.status!=='Cancelado'}).reduce((s,o)=>s+Number(o.total||0),0));
+ drawBars(document.getElementById('revenueChart'),days.map(d=>d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})),revenue);
+ const statuses=['Recebido','Em preparação','Enviado','Concluído','Cancelado'];
+ const counts=statuses.map(st=>orders.filter(o=>o.status===st).length);
+ drawBars(document.getElementById('statusChart'),['Receb.','Prepar.','Enviado','Concl.','Cancel.'],counts);
+}
+const originalRenderAdmin=renderAdmin;
+renderAdmin=function(){originalRenderAdmin();drawAdminCharts();fillStoreSettingsForm();applyAdminPermissions()};
+
+const DEFAULT_STORE_SETTINGS={brandName:'BRAGA CAFÉ',brandTag:'Do campo à sua xícara.',announcement:'✦ FRETE ESPECIAL para todo o Brasil em compras acima de R$ 199 · Café selecionado com cuidado',heroTitle:'Do campo à sua xícara.',heroText:'Cafés especiais, selecionados com paixão e cultivados para transformar seus momentos em experiências.',storyTitle:'Tradição, origem e amor pelo café.',storyText:'Acreditamos que um bom café começa muito antes da primeira xícara. Está no cuidado com a terra, na escolha dos grãos e no respeito a cada etapa da produção. A Braga Café nasce para aproximar você dessa experiência.',storyImage:'',logoUrl:'',contactEmail:'contato@bragacafe.com.br'};
+let currentStoreSettings={...DEFAULT_STORE_SETTINGS};
+function applyStoreSettings(cfg={}){currentStoreSettings={...DEFAULT_STORE_SETTINGS,...cfg};document.querySelectorAll('.brand-name').forEach(el=>el.textContent=currentStoreSettings.brandName);document.querySelectorAll('.brand-tag').forEach(el=>el.textContent=currentStoreSettings.brandTag);const announcement=document.getElementById('storeAnnouncement');if(announcement)announcement.textContent=currentStoreSettings.announcement;const heroTitle=document.querySelector('.hero h1');if(heroTitle)heroTitle.textContent=currentStoreSettings.heroTitle;const heroText=document.querySelector('.hero p');if(heroText)heroText.textContent=currentStoreSettings.heroText;const title=document.getElementById('storyTitle');if(title)title.textContent=currentStoreSettings.storyTitle;const story=document.getElementById('storyText');if(story)story.textContent=currentStoreSettings.storyText;const storyImage=document.querySelector('.story-image');if(storyImage&&currentStoreSettings.storyImage)storyImage.style.backgroundImage=`url("${String(currentStoreSettings.storyImage).replace(/["\\]/g,'')}")`;document.querySelectorAll('.brand-mark').forEach(el=>{if(currentStoreSettings.logoUrl){el.innerHTML=`<img src="${safe(currentStoreSettings.logoUrl)}" alt="Logo ${safe(currentStoreSettings.brandName)}" style="width:100%;height:100%;object-fit:contain;border-radius:50%">`}else if(!el.querySelector('svg')){el.innerHTML='<span aria-hidden="true">✦</span>'}});const contact=document.querySelector('.footer-inner>div:nth-child(3) p');if(contact&&currentStoreSettings.contactEmail)contact.textContent='✉ '+currentStoreSettings.contactEmail;}
+function fillStoreSettingsForm(){const form=document.getElementById('storeSettingsForm');if(!form)return;Object.entries(currentStoreSettings).forEach(([k,v])=>{if(form.elements[k])form.elements[k].value=v||''})}
+async function saveStoreSettings(e){e.preventDefault();const form=e.target,fd=new FormData(form);const cfg={};for(const k of Object.keys(DEFAULT_STORE_SETTINGS))cfg[k]=String(fd.get(k)||'').trim();if(cfg.logoUrl&&!/^https:\/\//i.test(cfg.logoUrl)){toast('A URL do logo precisa começar com https://');return}if(cfg.storyImage&&!/^https:\/\//i.test(cfg.storyImage)){toast('A URL da imagem precisa começar com https://');return}try{if(!window.bragaFirebase?.ready)throw new Error('Firebase indisponível.');await window.bragaFirebase.saveStoreSettings(cfg);applyStoreSettings(cfg);toast('Personalização da loja salva no Firebase.')}catch(err){toast(err.message||'Não foi possível salvar.');}}
+async function resetStoreSettings(){if(!confirm('Restaurar a história, logo e textos padrão da loja?'))return;try{await window.bragaFirebase.saveStoreSettings(DEFAULT_STORE_SETTINGS);applyStoreSettings(DEFAULT_STORE_SETTINGS);fillStoreSettingsForm();toast('Configurações padrão restauradas.')}catch(err){toast('Não foi possível restaurar: '+err.message)}}
+function productForm(id){const p=products.find(x=>x.id===id)||{name:'',desc:'',price:'',stock:0,tag:'',img:''};showModal(`<h2>${id?'Editar produto':'Novo produto'}</h2><form onsubmit="saveProduct(event,${id||'null'})"><div class="field"><label>Nome</label><input name="name" value="${safe(p.name)}" required></div><div class="field"><label>Descrição</label><input name="desc" value="${safe(p.desc)}" required></div><div class="field"><label>Preço (R$)</label><input name="price" type="number" min="0" step=".01" value="${p.price}" required></div><div class="field"><label>Estoque</label><input name="stock" type="number" min="0" value="${p.stock}" required></div><div class="field"><label>Selo</label><input name="tag" value="${safe(p.tag)}"></div><div class="field"><label>URL da imagem</label><input name="img" type="url" value="${safe(p.img)}" placeholder="https://..."></div><button class="btn btn-primary" style="width:100%">Salvar produto</button></form>`)}
+async function saveProduct(e,id){e.preventDefault();const f=new FormData(e.target),obj={id:id||Date.now(),name:f.get('name'),desc:f.get('desc'),price:Number(f.get('price')),stock:Number(f.get('stock')),tag:f.get('tag'),img:f.get('img')};try{if(window.bragaFirebase?.ready)await window.bragaFirebase.saveProduct(obj);if(id)products=products.map(p=>String(p.id)===String(id)?obj:p);else products.push(obj);save();closeModal();renderProducts();renderAdmin();toast('Produto salvo'+(window.bragaFirebase?.ready?' na nuvem.':'.'))}catch(err){toast('Não foi possível salvar no Firebase. Confira as regras.');console.error(err)}}
+async function deleteProduct(id){if(!confirm('Excluir este produto?'))return;try{if(window.bragaFirebase?.ready)await window.bragaFirebase.deleteProduct(id);products=products.filter(p=>String(p.id)!==String(id));cart=cart.filter(p=>String(p.id)!==String(id));save();renderProducts();updateCart();renderAdmin()}catch(err){toast('Não foi possível excluir no Firebase.');console.error(err)}}
+async function changeStatus(id,status){const o=orders.find(x=>x.id===id);if(o){o.status=status;save();try{if(window.bragaFirebase?.ready)await window.bragaFirebase.updateOrderStatus(id,status);toast('Status atualizado.')}catch(err){toast('Status local atualizado, mas falhou a sincronização.');console.error(err)}}}function resetDemo(){if(!confirm('Restaurar produtos iniciais? Pedidos e clientes serão mantidos.'))return;products=DEFAULT_PRODUCTS.map(p=>({...p}));save();renderProducts();renderAdmin()}
+function exportData(){const blob=new Blob([JSON.stringify({products,orders,news},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='braga-cafe-dados.json';a.click();URL.revokeObjectURL(a.href)}
+document.querySelector('.search input')?.addEventListener('input',e=>renderProducts(e.target.value));
+renderProducts();updateCart();
+ window.BRAGA_PAYMENT_API_URL = window.BRAGA_PAYMENT_API_URL || '';
+ window.BRAGA_ADMIN_API_URL = window.BRAGA_ADMIN_API_URL || 'https://us-central1-braga-88ff0.cloudfunctions.net/teamAdmin';
+(async function initBragaFirebase(){
+ const config={apiKey:"AIzaSyCHC1s8BrPsmdgQYJJaCDD3U7ywqMdKgKI",authDomain:"braga-88ff0.firebaseapp.com",projectId:"braga-88ff0",storageBucket:"braga-88ff0.firebasestorage.app",messagingSenderId:"315781095149",appId:"1:315781095149:web:0d5ee648e2ad22738636e4",measurementId:"G-B8H257B3RE"};
+ try{
+  const [appSdk,authSdk,dbSdk]=await Promise.all([import('https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js'),import('https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js'),import('https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js')]);
+  const app=appSdk.initializeApp(config),auth=authSdk.getAuth(app),db=dbSdk.getFirestore(app);
+  await authSdk.setPersistence(auth,authSdk.browserSessionPersistence);
+  const api={ready:true,auth,db,currentUser:null,
+   async signIn(email,password){const cred=await authSdk.signInWithEmailAndPassword(auth,email,password);try{if(!cred.user.emailVerified)throw new Error('Confirme seu endereço de e-mail antes de acessar o painel.');const token=await authSdk.getIdTokenResult(cred.user,true);if(token.claims.admin!==true)throw new Error('Esta conta não possui autorização administrativa.');this.currentUser=cred.user;const permissions=token.claims.permissions||{};const master=token.claims.superAdmin===true||!token.claims.permissions;if(master||permissions.ordersView===true||permissions.ordersEdit===true){const orderSnap=await dbSdk.getDocs(dbSdk.collection(db,'orders'));orders=orderSnap.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>(b.createdAt||'').localeCompare(a.createdAt||''));save()}else{orders=[]}return cred}catch(err){await authSdk.signOut(auth);throw err}},
+   async registerCustomer(name,email,password){const cred=await authSdk.createUserWithEmailAndPassword(auth,email,password);await authSdk.updateProfile(cred.user,{displayName:name});await dbSdk.setDoc(dbSdk.doc(db,'customers',cred.user.uid),{uid:cred.user.uid,name,email:email.toLowerCase(),createdAt:new Date().toISOString()});this.currentUser=cred.user;return cred},
+   async signInCustomer(email,password){const cred=await authSdk.signInWithEmailAndPassword(auth,email,password);this.currentUser=cred.user;return cred},
+   async getMyOrders(){const user=auth.currentUser;if(!user)throw new Error('Entre na sua conta.');const q=dbSdk.query(dbSdk.collection(db,'orders'),dbSdk.where('customerUid','==',user.uid));const snap=await dbSdk.getDocs(q);return snap.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>(b.createdAt||'').localeCompare(a.createdAt||''))},
+   async resetPassword(email){return authSdk.sendPasswordResetEmail(auth,email)},
+   async signOut(){this.currentUser=null;return authSdk.signOut(auth)},
+   async saveProduct(p){const id=String(p.id);await dbSdk.setDoc(dbSdk.doc(db,'products',id),{...p,id},{merge:true})},
+   async deleteProduct(id){await dbSdk.deleteDoc(dbSdk.doc(db,'products',String(id)))},
+   async addOrder(o){const user=auth.currentUser;if(!user||user.uid!==o.customerUid)throw new Error('Entre na sua conta para registrar o pedido.');const ref=await dbSdk.addDoc(dbSdk.collection(db,'orders'),{...o,orderCode:o.id,customerUid:user.uid,email:user.email});return ref.id},
+   async updateOrderStatus(id,status){await dbSdk.updateDoc(dbSdk.doc(db,'orders',id),{status})},
+   async getStoreSettings(){const snap=await dbSdk.getDoc(dbSdk.doc(db,'settings','storefront'));return snap.exists()?snap.data():{}},
+   async saveStoreSettings(settings){await dbSdk.setDoc(dbSdk.doc(db,'settings','storefront'),settings,{merge:true})},
+   async load(){const snap=await dbSdk.getDocs(dbSdk.collection(db,'products'));if(!snap.empty){products=snap.docs.map(d=>({...d.data(),id:d.id}));save();renderProducts()}try{const cfg=await dbSdk.getDoc(dbSdk.doc(db,'settings','storefront'));if(cfg.exists())applyStoreSettings(cfg.data())}catch(e){console.warn('Configurações da loja indisponíveis',e)}}
+  };
+  window.bragaFirebase=api;authSdk.onAuthStateChanged(auth,user=>{api.currentUser=user});await api.load();
+  document.documentElement.dataset.firebase='connected';
+ }catch(err){console.warn('Firebase indisponível; modo local ativado.',err);window.bragaFirebase={ready:false};document.documentElement.dataset.firebase='local'}
+})();
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.product').forEach(el=>observer.observe(el));const grid=document.getElementById('productGrid');new MutationObserver(()=>grid.querySelectorAll('.product:not(.revealed)').forEach(el=>observer.observe(el))).observe(grid,{childList:true});}else document.querySelectorAll('.product').forEach(el=>el.classList.add('revealed'));
+
+
+function csvCell(value) {
+    const text = String(value ?? '').replace(/"/g, '""');
+    return `"${text}"`;
+}
+
+function downloadCsv(filename, rows) {
+    const content = '\ufeff' + rows.map(row => row.map(csvCell).join(';')).join('\n');
+    const blob = new Blob([content], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+}
+
+function exportOrdersCsv() {
+    const rows = [['Código', 'Cliente', 'Data', 'Total', 'Status']];
+    orders.forEach(order => rows.push([
+        order.id,
+        order.customer,
+        order.date || order.createdAt,
+        Number(order.total || 0).toFixed(2).replace('.', ','),
+        order.status
+    ]));
+    downloadCsv('braga-cafe-pedidos.csv', rows);
+}
+
+function exportProductsCsv() {
+    const rows = [['ID', 'Produto', 'Descrição', 'Preço', 'Estoque', 'Categoria']];
+    products.forEach(product => rows.push([
+        product.id,
+        product.name,
+        product.desc,
+        Number(product.price || 0).toFixed(2).replace('.', ','),
+        product.stock,
+        product.tag
+    ]));
+    downloadCsv('braga-cafe-produtos.csv', rows);
+}
+
+function renderAdminOrders() {
+    const host = document.getElementById('adminOrders');
+    if (!host) return;
+
+    const search = (document.getElementById('orderSearch')?.value || '').trim().toLowerCase();
+    const status = document.getElementById('orderStatusFilter')?.value || '';
+    const filtered = orders.filter(order => {
+        const matchesSearch = `${order.id || ''} ${order.customer || ''}`.toLowerCase().includes(search);
+        const matchesStatus = !status || order.status === status;
+        return matchesSearch && matchesStatus;
+    });
+
+    if (!filtered.length) {
+        host.innerHTML = '<p class="muted">Nenhum pedido encontrado com esses filtros.</p>';
+        return;
+    }
+
+    host.innerHTML = `<table class="admin-table">
+<thead><tr><th>Código</th><th>Cliente</th><th>Data</th><th>Total</th><th>Status</th></tr></thead>
+<tbody>${filtered.map(order => `<tr>
+            <td>${safe(order.id)}</td>
+            <td>${safe(order.customer || 'Cliente')}</td>
+            <td>${safe(order.date || order.createdAt || '—')}</td>
+            <td>${money(Number(order.total || 0))}</td>
+            <td><select onchange="changeStatus('${safe(order.id)}', this.value)" aria-label="Status do pedido ${safe(order.id)}">
+                ${['Recebido', 'Em preparação', 'Enviado', 'Concluído', 'Cancelado'].map(item => `<option ${item === order.status ? 'selected' : ''}>${item}</option>`).join('')}
+            </select></td>
+        </tr>`).join('')}</tbody>
+</table>`;
+
+    const user = window.bragaFirebase?.currentUser;
+    if (user) {
+        user.getIdTokenResult().then(({ claims }) => {
+            const permissions = claims.permissions || {};
+            const canEdit = claims.superAdmin === true || (!claims.permissions && claims.admin === true) || permissions.ordersEdit === true;
+            host.querySelectorAll('select').forEach(select => select.disabled = !canEdit);
+        }).catch(() => host.querySelectorAll('select').forEach(select => select.disabled = true));
+    }
+}
+
+function renderStockAlerts() {
+    const host = document.getElementById('stockAlerts');
+    if (!host) return;
+
+    const lowStock = products.filter(product => Number(product.stock || 0) <= 5);
+    if (!lowStock.length) {
+        host.innerHTML = '<p class="muted">Estoque saudável: nenhum produto com 5 unidades ou menos.</p>';
+        return;
+    }
+
+    host.innerHTML = `<h4>Alertas de estoque baixo</h4>${lowStock.map(product => `
+        <div class="stock-alert">
+            <span><strong>${safe(product.name)}</strong> · ${Number(product.stock || 0)} unidade(s)</span>
+            <button class="small-btn" type="button" onclick="productForm(${Number(product.id)})">Atualizar estoque</button>
+        </div>`).join('')}`;
+}
+
+function printAdminReport() {
+    window.print();
+}
+
+const renderAdminWithExtras = renderAdmin;
+renderAdmin = function () {
+    renderAdminWithExtras();
+    renderAdminOrders();
+    renderStockAlerts();
+};
+  </script>
+ </body>
+</html>
